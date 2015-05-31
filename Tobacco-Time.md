@@ -17,7 +17,7 @@ Replace usage of system calls in your code:
 - Use `Environment.Time.Local` in place of `DateTime.Now`
 - Use `Environment.Time.Universal` in place of `DateTime.UtcNow`
 
-Mock behavior in unit tests (Ninject syntax):
+Mock behavior in unit tests (Moq syntax):
 - `Environment.Time = Mock.Of<ITime>();`
 
 #### Bindings
